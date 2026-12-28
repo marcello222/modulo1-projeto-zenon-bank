@@ -6,12 +6,8 @@ public record Transaction(
         int step,
         TransactionType type,
         BigDecimal amount,
-        String nameOrig,
-        BigDecimal oldbalanceOrg,
-        BigDecimal newbalanceOrig,
-        String nameDest,
-        BigDecimal oldbalanceDest,
-        BigDecimal newbalanceDest,
+        Customer origin,
+        Customer destination,
         boolean isFraud,
         boolean isFlaggedFraud
 ) {
