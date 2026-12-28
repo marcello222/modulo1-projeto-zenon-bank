@@ -6,8 +6,8 @@ public record Transaction(
         int step,
         TransactionType type,
         BigDecimal amount,
-        Customer origin,
-        Customer destination,
+        TransactionCustomer origin,
+        TransactionCustomer recipient,
         boolean isFraud,
         boolean isFlaggedFraud
 ) {

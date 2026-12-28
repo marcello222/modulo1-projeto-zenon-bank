@@ -29,8 +29,8 @@ public class TransactionIngestor {
                 Integer.parseInt(columns[0]),
                 TransactionType.valueOf(columns[1]),
                 new BigDecimal(columns[2]),
-                new Customer(columns[3], new BigDecimal(columns[4]), new BigDecimal(columns[5])),
-                new Customer(columns[6], new BigDecimal(columns[7]), new BigDecimal(columns[8])),
+                new TransactionCustomer(columns[3], new BigDecimal(columns[4]), new BigDecimal(columns[5])),
+                new TransactionCustomer(columns[6], new BigDecimal(columns[7]), new BigDecimal(columns[8])),
                 "1".equals(columns[9]),
                 "1".equals(columns[10])
         );
